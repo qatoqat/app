@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-built="1796737139257">
+<html lang="en" data-built="1796745103013">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -22,7 +22,7 @@
     :root.large { --most: 900px; }
     :root.gap { --above: min(4rem, var(--spare) / 2); }
     :root.centre { --above: calc(var(--spare) / 2); }
-    html, body { margin: 0; height: 100%; background: #22a4f3; overflow: hidden; }
+    html, body { margin: 0; height: 100%; background: var(--sides, #22a4f3); overflow: hidden; }
     /* No room for the bars (a phone on its side), or the whole screen is the game's. */
     @media (max-height: 520px) { :root { --bar: 0px; --between: 0px !important; } }
     :root:fullscreen { --bar: 0px; --between: 0px !important; --most: 100000px; --above: calc(var(--spare) / 2); }
@@ -102,6 +102,6 @@
   </div>
   <div id="message"><span class="loading">Loading Glacier&hellip;</span></div>
   <noscript>Glacier needs JavaScript.</noscript>
-  <script type="module" src="start-6e220a1d4f1259d2.js"></script>
+  <script type="module" src="start-158fa27201cc1a3a.js"></script>
 </body>
 </html>
